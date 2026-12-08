@@ -1,0 +1,46 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  font-family: 'Geist', sans-serif;
+  color: #F5F5F5;
+  background: #0B0B0D;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  --background: #0B0B0D;
+  --surface: #141417;
+  --border: #27272C;
+  --foreground: #F5F5F5;
+  --muted: #A1A1AA;
+  --accent: #C4F77B;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #C4F77B;
+  color: #0B0B0D;
+}

@@ -1,0 +1,3 @@
+import { useState } from 'react'
+import { Layers, ArrowUpRight, Menu, X } from 'lucide-react'
+export default function Navbar(){const [open,setOpen]=useState(false);return <header className="od-nav"><a className="brand" href="#home"><Layers size={25}/>offdesk<span>.</span></a><button className="menu-toggle" aria-label="Toggle navigation" aria-expanded={open} onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</button><nav className={open?'nav-links open':'nav-links'}><a href="#product" onClick={()=>setOpen(false)}>Product</a><a href="#demo" onClick={()=>setOpen(false)}>Explore demo</a></nav><a className="nav-cta" href="#demo">Try the demo <ArrowUpRight size={15}/></a></header>}
